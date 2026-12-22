@@ -3,8 +3,8 @@ vcpkg_check_linkage(ONLY_STATIC_LIBRARY)
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO rafat/wavelib
-    REF 7f61bf592f3c470b2a7d8199431fde821d7253ac
-    SHA512 c977e0a3fb9235d2ca84e25f0f5479c4bd6d8dc5d3f7fcb0d6c259519d2273f5eff6ab43d47d2b2e325a1f736135efbf69d2dced8ec2bc16a7f51d38ed4046eb
+    REF 47adc9d8606d537b5e79da198dd9319f876d0147
+    SHA512 d0b6504fc9dae6ae7c68729bd40d2a1f8a7c345e45ca4e43251a53e690e38a367220f95e877b8d2e517770b641c59d32b1fe6292ad674c75377a085cb7f7b954
     HEAD_REF master
     PATCHES
         disable-test.patch
