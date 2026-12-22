@@ -1,6 +1,6 @@
 {
   "name": "wavelib",
-  "version-date": "2025-12-12",
+  "version-date": "2026-12-22",
   "description": "C implementation of wavelet transform (DWT,SWT and MODWT)",
   "homepage": "https://github.com/rafat/wavelib",
   "license": "BSD-3-Clause",
